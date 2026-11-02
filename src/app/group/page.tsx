@@ -29,7 +29,7 @@ export default function GroupPage() {
   const fetchResults = useCallback(async () => {
     try {
       const res = await fetch("/api/results");
-      const data = await res.json();
+      const data = (await res.json()) as ResultEntry[];
       setResults(data);
     } catch {
       // 네트워크 오류 무시

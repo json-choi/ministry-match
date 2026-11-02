@@ -7,7 +7,7 @@ export default function QrPage() {
     <div className="flex min-h-dvh flex-col items-center justify-center gap-6 bg-[var(--color-bg)] px-4">
       <h1 className="text-xl font-bold text-[var(--color-primary)]">은사 테스트</h1>
       <QRCodeSVG
-        value="https://ministry-match.vercel.app/"
+        value="https://ministry-match.notish.cloud/"
         size={320}
         level="M"
         marginSize={2}
