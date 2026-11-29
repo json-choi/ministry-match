@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { MINISTRIES, QUESTIONS } from "@/data/models";
+import QrShareModal from "@/components/QrShareModal";
 import {
   Music, Video, BookOpen, MicVocal, HeartHandshake,
   Moon, Sprout, HandHeart, HandHelping,
@@ -201,6 +202,8 @@ export default function MinistryTest() {
         >
           검사 시작 <ArrowRight size={20} strokeWidth={2.5} />
         </button>
+
+        <QrShareModal />
       </motion.div>
     );
   }

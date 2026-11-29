@@ -12,7 +12,7 @@ export default function QrPage() {
         level="M"
         marginSize={2}
         bgColor="transparent"
-        fgColor="var(--color-text)"
+        fgColor="var(--color-text-main)"
       />
       <p className="text-sm text-[var(--color-text-muted)]">QR 코드를 스캔해서 테스트를 시작하세요</p>
     </div>
